@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Developer Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:lightslategray;
+color:#333;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 15px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+section{
+padding:100px 60px;
+min-height:100vh;
+}
+
+#home{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:lightslategray;
+color:black;
+}
+
+#home h1{
+font-size:40px;
+}
+
+#home p{
+margin-top:10px;
+font-size:18px;
+}
+#home img{
+    border-radius:150% ;
+}
+
+.btn{
+margin-top:20px;
+padding:10px 20px;
+background:#38bdf8;
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#0284c7;
+}
+
+h2{
+margin-bottom:20px;
+color:#0f172a;
+}
+
+.skills-list, .project-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+margin: 10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+width:75%;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+#contact{
+    padding:60px;
+    text-align:center;
+}
+
+#contact h2{
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.contact-card{
+    width:500px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.contact-item{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.contact-item span{
+    font-weight:bold;
+    color:#333;
+}
+
+.contact-item a{
+    text-decoration:none;
+    color:#0077b5;
+}
+
+.contact-item a:hover{
+    text-decoration:underline;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h2>MyPortfolio</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#internships">Internships</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section id="home">
+<h1>Hello, I'm Jeyabharathi</h1>
+<h3>Aspiring FullStack Developer</h3>
+
+ 
+</p>
+<img src="c:\Users\Admin\Documents\m.jpg">
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-list">
+
+<ul>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">React Js</div>
+<div class="card">SQL</div>
+<div class="card">Java</div>
+<div class="card">SpringBoot</div>
+
+</ul>
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project-list">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Personal developer portfolio using HTML and CSS.</p>
+</div>
+
+<div class="card">
+<h3>Student Management System</h3>
+<p>Developed a Student Course Management System using Java, Spring Boot, and MySQL with CRUD operations to manage student records.
+</p>
+</div>
+
+<div class="card">
+<h3>Ecommerce-Website</h3>
+<p>Developed a responsive E-commerce website using HTML, CSS, and JavaScript to display products and simulate an online shopping experience.
+
+</p>
+</div>
+
+<div class="card">
+<h3>Bus Reservation System</h3>
+<p>Developed a Bus Reservation System using Java, Spring Boot, and MySQL with CRUD operations to manage bus schedules and passenger bookings.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="certificates">
+<h2>Certificates</h2>
+
+<div class="card">
+<a href=" c:\Users\Admin\Downloads\intellipaat.com_academy_certificate-link__Yz05MjcmdT0zMzI5MzImZXh0PTE=.pdf">Java Programming Certificate</a>
+
+</div>
+
+<div class="card">
+<a href="c:\Users\Admin\Downloads\intellipaat.com_academy_certificate-link__Yz02MTkmdT0zMzIxOTgmZXh0PTE=.pdf">SQL Certificate</a>
+</div>
+
+<div class="card">
+<a href="c:\Users\Admin\Downloads\intellipaat.com_academy_certificate-link__Yz05MjcmdT0zMzI5MzImZXh0PTE=.pdf">Excel Certificate</a>
+</div>
+
+</section>
+
+<section id="internships">
+<h2>Internships</h2>
+
+<div class="card">
+<p>Java FullStack Intern(present) – Gradtwin Private Limited </p>
+</div>
+
+</section>
+
+
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <div class="contact-card">
+
+    <div class="contact-item">
+      <span>Email:</span>
+      <a href="mailto:k.bharathi0409@gmail.com">k.bharathi0409@gmail.com</a>
+    </div>
+
+    <div class="contact-item">
+      <span>LinkedIn:</span>
+      <a href="https://linkedin.com/in/jeyabharathi0409" target="_blank">
+        linkedin.com/in/jeyabharathi0409
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span>GitHub:</span>
+      <a href="https://github.com/jeyabharathi-k" target="_blank">
+        github.com/jeyabharathi-k
+      </a>
+    </div>
+
+    <div class="contact-item">
+      <span>Phone:</span>
+      <p>8778969675</p>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+<p>© 2026 Jeyabharathi | Developer Portfolio</p>
+</footer>
+
+</body>
+</html>
